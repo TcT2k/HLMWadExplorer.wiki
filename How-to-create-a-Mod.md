@@ -1,6 +1,8 @@
 Let's say you might want to replace the tiger mask with a different tiger.
 ![Unmodded HLM2 Screenshot](https://tct2k.github.io/HLMWadExplorer/images/tutorial/step1.jpg)
 
+Download and extract [HLMWadExplorer](https://github.com/TcT2k/HLMWadExplorer/releases).
+
 Locate the sprite you want to replace From the **Resource** menu select **Extract** to save the original bitmap Load it into and editor
 ![Replace resource](https://tct2k.github.io/HLMWadExplorer/images/tutorial/step2.png)
 
