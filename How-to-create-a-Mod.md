@@ -2,11 +2,12 @@ First [Download](https://github.com/TcT2k/HLMWadExplorer/releases) and extract H
 
 Let's say you might want to replace the tiger mask with a different tiger.
 
-<img alt="Unmodded HLM 2 Screenstho" src="https://tct2k.github.io/HLMWadExplorer/images/tutorial/step1.jpg" width="400">
+<img alt="Unmodded HLM 2 Screenshot" src="https://tct2k.github.io/HLMWadExplorer/images/tutorial/step1.jpg" width="400">
 
 1. Locate the sprite you want to replace
 2. From the **Resource** menu select **Extract** to save the original bitmap
 3. Load it into an editor (e.g. [Paint.net](http://www.getpaint.net))
+4. Edit the *PNG file* in an editor (Make sure to maintain the alpha channel)
 4. From the **Resource** menu select **Replace** and select the edited image (Image has to be same size as the Original)
 
 <img alt="Replace resource" src="https://tct2k.github.io/HLMWadExplorer/images/tutorial/step2.png" width="420">
