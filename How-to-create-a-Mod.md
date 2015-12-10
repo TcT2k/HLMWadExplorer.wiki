@@ -1,19 +1,25 @@
+First [Download](https://github.com/TcT2k/HLMWadExplorer/releases) and extract HLMWadExplorer.
+
 Let's say you might want to replace the tiger mask with a different tiger.
-![Unmodded HLM2 Screenshot](https://tct2k.github.io/HLMWadExplorer/images/tutorial/step1.jpg)
 
-Download and extract [HLMWadExplorer](https://github.com/TcT2k/HLMWadExplorer/releases).
+<img alt="Unmoedded HLM 2 Screenstho" src="https://tct2k.github.io/HLMWadExplorer/images/tutorial/step1.jpg" width="400">
 
-Locate the sprite you want to replace From the **Resource** menu select **Extract** to save the original bitmap Load it into and editor
-![Replace resource](https://tct2k.github.io/HLMWadExplorer/images/tutorial/step2.png)
+1. Locate the sprite you want to replace
+2. From the **Resource** menu select **Extract** to save the original bitmap
+3. Load it into an editor (e.g. [Paint.net](http://www.getpaint.net))
+4. From the **Resource** menu select **Replace** and select the edited image (Image has to be same size as the Original)
 
-From the **Resource** menu select **Replace** and select the edited image (Image has to be same size as the Original)
-![Select replacement file](https://tct2k.github.io/HLMWadExplorer/images/tutorial/step3.png)
+<img alt="Replace resource" src="https://tct2k.github.io/HLMWadExplorer/images/tutorial/step2.png" width="420">
+<img alt="Select replacement file" src="https://tct2k.github.io/HLMWadExplorer/images/tutorial/step3.png" width="380">
 
-From the **File** menu select **Save** to save your mod
-![Save Mod](https://tct2k.github.io/HLMWadExplorer/images/tutorial/step4.png)
+1. From the **File** menu select **Save** to save your mod
+2. Set a useful file name and the game will use this patchwad the next time it starts.
+ * On Windows mods have to be placed in `Documents\My Games\HotlineMiami2\Mods`
+ * On OS X mods have to be placed in `~/Library/Application Support/HotlineMiami2/Mods`
 
-Set a useful file name and the game will use this patchwad the next time it starts.
-![Set filename](https://tct2k.github.io/HLMWadExplorer/images/tutorial/step5.png)
+<img alt="Save Mod" src="https://tct2k.github.io/HLMWadExplorer/images/tutorial/step4.png" width="420">
+<img alt="Set filename" src="https://tct2k.github.io/HLMWadExplorer/images/tutorial/step5.png" width="380">
 
 This how your mod looks ingame:
-![Modded HLM2 Screenshot](https://tct2k.github.io/HLMWadExplorer/images/tutorial/step6.jpg)
+
+<img alt="Modded HLM2 Screenshot" src="https://tct2k.github.io/HLMWadExplorer/images/tutorial/step6.jpg" width="400">
