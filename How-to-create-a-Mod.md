@@ -19,6 +19,8 @@ Let's say you might want to replace the tiger mask with a different tiger.
  * On OS X mods have to be placed in `~/Library/Application Support/HotlineMiami2/Mods`
  * On Linux/SteamOS mods have to be placed in `~/HotlineMiami2/Mods`
 
+You can also [bundle](How to bundle a Mod with a Level) .patchwads with levels.
+
 <img alt="Save Mod" src="https://tct2k.github.io/HLMWadExplorer/images/tutorial/step4.png" width="420">
 <img alt="Set filename" src="https://tct2k.github.io/HLMWadExplorer/images/tutorial/step5.png" width="380">
 
